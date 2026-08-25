@@ -1,3 +1,5 @@
+
+
 # z370n-wifi-vega64
 
 # 已知问题
@@ -131,7 +133,7 @@ Bios已经升到F12，除了要解锁CFG LOck，其它与之前用的F3 ~F10基�
 >
 > ## Vega64 跑分如图：
 >[Luxmark](https://user-images.githubusercontent.com/9880101/56673621-2c69f500-66eb-11e9-8387-d234d73bec1d.png)
->[OpenCL](https://user-images.githubusercontent.com/9880101/56673816-91254f80-66eb-11e9-8613-a1f18767d557.png)
+>[OpenCL](https://user-images.githubusercontent.com/9880101/56673816-91254f80-66eb-11e9-9613-a1f18767d557.png)
 
 <br>
 
@@ -144,7 +146,7 @@ Bios已经升到F12，除了要解锁CFG LOck，其它与之前用的F3 ~F10基�
 > **使用Hackintool定制需要工作的USB口，生成 SSDT-EC.aml 、 SSDT-UIAC.aml、SSDT-EC-USBX** 。
 >
 >- SSDT-EC.aml 、 SSDT-UIAC.aml、SSDT-EC-USBX要放在 OC/ACPI
->- USBPorts.kext 放在 OC/Kexts
+>- USBinjectAll.kext 放在 OC/Kexts
 >
 >
 **SSDT的定制参考以下的图表，不要超过15个端口即可。**注意：** 我的端口禁用了P3、P4的USB2和USB3。**
